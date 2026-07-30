@@ -1,0 +1,6 @@
+{
+  "name": "الباشا",
+  "description": "تطبيق الباشا لإدارة منتجات القرطاسية والأدوات المكتبية بالباركود، الاسم، السعر، واستيراد ملفات الإكسل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
